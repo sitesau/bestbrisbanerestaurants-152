@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1012,
+  "structure": "umbrella",
+  "slug": "bestbrisbanerestaurants-152",
+  "project": "restaurants-brisbane-suburb-guide-651604e8d0792591e3a7dbf173690",
+  "parent_t1_ref": "bestbrisbanerestaurants-013",
+  "node_role": "buffer",
+  "money_target": "bestbrisbanerestaurants.com.au",
+  "primary_kw": "restaurants brisbane suburb guide",
+  "intended_url": "https://sites-e470-2.web.app/restaurants-brisbane-suburb-guide-651604e8d0792591e3a7dbf173690/",
+  "tier": "T2",
+  "writeback_nonce": "49394d2a43041ba3",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/restaurants-brisbane-013/",
+      "anchor": "restaurants brisbane explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
